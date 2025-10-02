@@ -1,0 +1,48 @@
+/* Neo theme — visual apenas */
+:root{
+  --primary-color:#8b5cf6; /* violet-500 */
+  --primary-dark:#7c3aed;
+  --accent-color:#22c55e;
+  --muted:#94a3b8;
+  --border:rgba(148,163,184,.18);
+  --text:#e5e7eb;
+  --bg:#0b1120;
+  --card:#0f172a;
+}
+
+body{
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(139,92,246,.12), transparent),
+    radial-gradient(1000px 500px at 110% -10%, rgba(34,197,94,.10), transparent),
+    #0b1120;
+  color:var(--text);
+}
+
+/* Cartões, inputs, botões */
+.card{background:linear-gradient(180deg, rgba(15,23,42,.92), rgba(15,23,42,.86)); border:1px solid var(--border); color:var(--text); backdrop-filter:blur(10px); border-radius:18px;}
+.card:hover{box-shadow:0 10px 28px rgba(2,6,23,.35); transform:translateY(-1px); transition:.2s ease;}
+.form-control,.form-select{background:rgba(14,20,36,.86); color:var(--text); border:1px solid var(--border); border-radius:14px;}
+.form-control:focus,.form-select:focus{border-color:rgba(139,92,246,.6); box-shadow:0 0 0 .2rem rgba(139,92,246,.25);}
+.btn{border-radius:999px;}
+.btn-primary{background:linear-gradient(135deg, var(--primary-color), var(--primary-dark)); border:1px solid rgba(139,92,246,.45);}
+.btn-outline-light{border:1px solid var(--border);}
+
+/* Navbar nova */
+.navbar-neo{
+  background:rgba(2,6,23,.65)!important; backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--border);
+}
+.navbar-neo .nav-link{color:var(--muted)!important;}
+.navbar-neo .nav-link:hover{color:var(--text)!important;}
+.navbar-brand-neo{font-weight:800; letter-spacing:.3px;}
+
+/* Tabelas */
+.table{color:var(--text);}
+.table thead th{background:rgba(148,163,184,.08); border-bottom-color:rgba(148,163,184,.2);}
+.table tbody tr{border-color:rgba(148,163,184,.08);}
+.table tbody tr:hover{background:rgba(148,163,184,.06);}
+
+/* Dropzone */
+.neo-droparea{border:1px dashed rgba(139,92,246,.45); border-radius:16px; padding:2rem; text-align:center; cursor:pointer; background:linear-gradient(180deg, rgba(16,24,40,.6), rgba(16,24,40,.3)); transition:.2s ease;}
+.neo-droparea:hover{transform:translateY(-1px); box-shadow:0 12px 30px rgba(2,6,23,.35);}
+.neo-droparea.dragover{border-color:rgba(139,92,246,.9); background:linear-gradient(180deg, rgba(139,92,246,.12), rgba(16,24,40,.25));}
